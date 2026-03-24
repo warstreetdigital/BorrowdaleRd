@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borrowdale Road | Verified. Premium. Trusted.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Ambient Background: Soft sunlight effect on premium dark base */
+            background: radial-gradient(circle at 50% -10%, #1a1814 0%, #050505 100%);
+            color: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+            min-height: 100vh;
+        }
+
+        .font-black { font-weight: 900; }
+        .tracking-tighter { letter-spacing: -0.05em; }
+        .tracking-widest { letter-spacing: 0.2em; }
+        
+        /* Premium Card Style with Hover Polish */
+        .slot-card {
+            position: relative;
+            background: linear-gradient(145deg, rgba(15, 15, 15, 0.8) 0%, rgba(5, 5, 5, 0.9) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            backdrop-filter: blur(10px);
+        }
+        .slot-card:hover {
+            border-color: rgba(255, 255, 255, 0.1);
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(255, 255, 255, 0.02);
+        }
+
+        /* Verified Badge Style */
+        .verified-badge {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 12px;
+            background: rgba(59, 130, 246, 0.08);
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            border-radius: 100px;
+            color: rgba(96, 165, 250, 0.9);
+            font-size: 8px;
+            font-weight: 900;
+            letter-spacing: 0.15em;
+            box-shadow: 0 0 15px rgba(59, 130, 246, 0.05);
+        }
+
+        /* Ambient Light Layer */
+        .ambient-light {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 40vh;
+            background: radial-gradient(circle at 50% 0%, rgba(255, 230, 180, 0.02) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body class="selection:bg-blue-500 selection:text-white">
+
+    <div class="ambient-light"></div>
+
+    <!-- Header -->
+    <header class="relative z-10 sticky top-0 bg-[#050505]/60 backdrop-blur-2xl border-b border-white/5 px-8 py-8 flex justify-between items-start">
+        <div>
+            <button onclick="goHome()" class="group flex items-center gap-4 mb-10">
+                <div class="relative w-10 h-10 flex items-center justify-center">
+                    <div class="absolute inset-0 border border-white/10 rounded-full group-hover:scale-110 group-hover:border-white/30 transition-all duration-500"></div>
+                    <i data-lucide="arrow-left" class="w-4 h-4 group-hover:-translate-x-1 transition-transform"></i>
+                </div>
+                <div class="flex flex-col items-start">
+                    <span class="text-[9px] uppercase tracking-[0.4em] text-gray-500 font-bold group-hover:text-gray-300 transition-colors">Back to City</span>
+                    <span class="text-[11px] uppercase tracking-[0.2em] font-black">The City</span>
+                </div>
+            </button>
+            <div class="flex items-center gap-3">
+                <h1 class="text-4xl font-black uppercase tracking-tighter leading-none">BORROWDALE ROAD</h1>
+                <div class="w-5 h-5 bg-blue-500 rounded-full flex items-center justify-center shadow-lg shadow-blue-500/20">
+                    <i data-lucide="check" class="w-3 h-3 text-white stroke-[4]"></i>
+                </div>
+            </div>
+            <p class="text-[10px] uppercase tracking-[0.3em] text-blue-400/80 font-bold mt-3">Verified. Premium. Trusted.</p>
+            <!-- Header Reinforcement -->
+            <p class="text-[8px] uppercase tracking-[0.5em] text-white/20 font-bold mt-2">Curated presence only</p>
+        </div>
+    </header>
+
+    <main class="relative z-10 px-8 py-16 max-w-3xl mx-auto space-y-24">
+        
+        <!-- Intro Text -->
+        <section class="max-w-xl">
+            <p class="text-gray-400 text-sm leading-relaxed tracking-wide font-light">
+                This street represents the refined lifestyle layer of the city. A curated, limited, and high-trust environment where quality is the only standard.
+            </p>
+        </section>
+
+        <!-- Verified Slots -->
+        <section class="space-y-12">
+            <div class="flex justify-between items-end border-b border-white/5 pb-6">
+                <h2 class="text-[10px] font-black uppercase tracking-[0.4em] text-gray-500">Verified Positions</h2>
+                <span class="text-[9px] uppercase tracking-widest text-blue-500 font-black">Status: Active</span>
+            </div>
+
+            <div class="grid grid-cols-1 gap-6">
+                <!-- Slot 1 -->
+                <div class="slot-card p-10 rounded-[2.5rem] flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+                    <div class="absolute top-8 right-8 verified-badge">
+                        <i data-lucide="shield-check" class="w-2.5 h-2.5"></i>
+                        <span>VERIFIED</span>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="text-2xl font-black uppercase tracking-tighter">RESTAURANT & LOUNGE</h3>
+                        <div class="flex gap-1 text-amber-400/80">
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3"></i>
+                        </div>
+                        <p class="text-xs text-gray-500 font-medium uppercase tracking-widest">Refined dining with a social atmosphere</p>
+                    </div>
+                    <button onclick="handleSlotAction('RESTAURANT & LOUNGE')" class="w-full md:w-auto px-10 py-4 bg-white text-black text-[10px] font-black uppercase tracking-[0.2em] rounded-full hover:bg-gray-200 transition-all">
+                        VIEW SLOT
+                    </button>
+                </div>
+
+                <!-- Slot 2 -->
+                <div class="slot-card p-10 rounded-[2.5rem] flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+                    <div class="absolute top-8 right-8 verified-badge">
+                        <i data-lucide="shield-check" class="w-2.5 h-2.5"></i>
+                        <span>VERIFIED</span>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="text-2xl font-black uppercase tracking-tighter">SALON & BARBER</h3>
+                        <div class="flex gap-1 text-amber-400/80">
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                        </div>
+                        <p class="text-xs text-gray-500 font-medium uppercase tracking-widest">Top-tier grooming and beauty services</p>
+                    </div>
+                    <button onclick="handleSlotAction('SALON & BARBER')" class="w-full md:w-auto px-10 py-4 bg-white text-black text-[10px] font-black uppercase tracking-[0.2em] rounded-full hover:bg-gray-200 transition-all">
+                        INQUIRE
+                    </button>
+                </div>
+
+                <!-- Slot 3 -->
+                <div class="slot-card p-10 rounded-[2.5rem] flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+                    <div class="absolute top-8 right-8 verified-badge">
+                        <i data-lucide="shield-check" class="w-2.5 h-2.5"></i>
+                        <span>VERIFIED</span>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="text-2xl font-black uppercase tracking-tighter">FASHION STORE</h3>
+                        <div class="flex gap-1 text-amber-400/80">
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3"></i>
+                        </div>
+                        <p class="text-xs text-gray-500 font-medium uppercase tracking-widest">Curated style and premium apparel</p>
+                    </div>
+                    <button onclick="handleSlotAction('FASHION STORE')" class="w-full md:w-auto px-10 py-4 bg-white text-black text-[10px] font-black uppercase tracking-[0.2em] rounded-full hover:bg-gray-200 transition-all">
+                        VIEW SLOT
+                    </button>
+                </div>
+
+                <!-- Slot 4 -->
+                <div class="slot-card p-10 rounded-[2.5rem] flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+                    <div class="absolute top-8 right-8 verified-badge">
+                        <i data-lucide="shield-check" class="w-2.5 h-2.5"></i>
+                        <span>VERIFIED</span>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="text-2xl font-black uppercase tracking-tighter">AIRBNB / STAY</h3>
+                        <div class="flex gap-1 text-amber-400/80">
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                        </div>
+                        <p class="text-xs text-gray-500 font-medium uppercase tracking-widest">Comfort, privacy, and modern living</p>
+                    </div>
+                    <button onclick="handleSlotAction('AIRBNB / STAY')" class="w-full md:w-auto px-10 py-4 bg-white text-black text-[10px] font-black uppercase tracking-[0.2em] rounded-full hover:bg-gray-200 transition-all">
+                        INQUIRE
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Verification Entry -->
+        <section class="py-20 border-t border-white/5 text-center space-y-12">
+            <div class="space-y-4">
+                <h2 class="text-3xl font-black uppercase tracking-tighter">ESTABLISH YOUR PRESENCE</h2>
+                <p class="text-gray-500 text-xs uppercase tracking-[0.3em] font-bold">Join the verified layer of Harare</p>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <button onclick="handleVerification('APPLY FOR VERIFICATION')" class="px-12 py-5 border border-white/10 text-white text-[10px] font-black uppercase tracking-[0.3em] rounded-full hover:bg-white/5 transition-all">
+                    APPLY FOR VERIFICATION
+                </button>
+                <button onclick="handleVerification('REQUEST FEATURED SLOT')" class="px-12 py-5 bg-blue-600 text-white text-[10px] font-black uppercase tracking-[0.3em] rounded-full hover:bg-blue-500 transition-all shadow-xl shadow-blue-500/20">
+                    REQUEST FEATURED SLOT
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 px-8 py-24 border-t border-white/5 text-center">
+        <p class="text-[10px] uppercase tracking-[0.5em] text-gray-700 font-black">© 2026 LONG LIVE HARARE // BORROWDALE ROAD</p>
+    </footer>
+
+    <script>
+        // Tracking Function
+        function trackEvent(eventName, value) {
+            console.log(`[Tracking] Event: ${eventName}${value ? `, Value: ${value}` : ''}`);
+        }
+
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // On Load
+        window.onload = () => {
+            trackEvent("enter_borrowdale");
+        };
+
+        // Navigation
+        function goHome() {
+            window.location.href = '/';
+        }
+
+        // Slot Interaction (Real WhatsApp Integration)
+        function handleSlotAction(categoryName) {
+            trackEvent("slot_click", categoryName);
+            
+            const phoneNumber = "263779388560";
+            const message = `Hello, I want to inquire about the ${categoryName} slot on Borrowdale Road.`;
+            const encodedMessage = encodeURIComponent(message);
+            
+            window.open(`https://wa.me/${phoneNumber}?text=${encodedMessage}`, "_blank");
+        }
+
+        // Verification Interaction
+        function handleVerification(type) {
+            trackEvent("apply_verification", type);
+            window.open("https://wa.me/263779388560", "_blank");
+        }
+    </script>
+</body>
+</html>
